@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" width="400" height="460" shape-rendering="crispEdges">
+  <g stroke="#241663" stroke-width="18" stroke-linejoin="round">
+    <!-- Cara superior roja -->
+    <path d="M20 88 L205 22 L372 88 L162 148 Z" fill="#E5141B" />
+
+    <!-- Cara izquierda amarilla -->
+    <path d="M20 88 L162 148 L162 412 L20 332 Z" fill="#F5C400" />
+
+    <!-- Cara frontal verde claro -->
+    <path d="M162 148 L372 88 L372 320 L162 412 Z" fill="#E9F1DC" />
+  </g>
+
+  <!-- Cola del globo -->
+  <path d="M186 318 L286 386 L150 452 L214 360 Z" fill="#E9F1DC" stroke="#241663" stroke-width="18" stroke-linejoin="round" />
+
+  <!-- Corazón pixel -->
+  <g transform="translate(184 160) scale(13)">
+    <g fill="#241663">
+      <rect x="1" y="0" width="2" height="1" />
+      <rect x="5" y="0" width="2" height="1" />
+      <rect x="0" y="1" width="7" height="1" />
+      <rect x="0" y="2" width="7" height="1" />
+      <rect x="0" y="3" width="7" height="1" />
+      <rect x="1" y="4" width="5" height="1" />
+      <rect x="2" y="5" width="3" height="1" />
+      <rect x="3" y="6" width="1" height="1" />
+      <rect x="1" y="1" width="1" height="1" />
+      <rect x="5" y="1" width="1" height="1" />
+    </g>
+    <g fill="#22A447">
+      <rect x="1" y="1" width="2" height="1" />
+      <rect x="4" y="1" width="2" height="1" />
+      <rect x="0" y="2" width="7" height="1" />
+      <rect x="0" y="3" width="7" height="1" />
+      <rect x="1" y="4" width="5" height="1" />
+      <rect x="2" y="5" width="3" height="1" />
+      <rect x="3" y="6" width="1" height="1" />
+    </g>
+    <g fill="#7EE08F">
+      <rect x="1" y="1" width="1" height="1" />
+      <rect x="1" y="2" width="1" height="1" />
+    </g>
+  </g>
+</svg>

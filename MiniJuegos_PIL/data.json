@@ -1,0 +1,2026 @@
+{
+  "meta": {
+    "titulo": "Aventuras Literarias",
+    "version": "2.0",
+    "descripcion": "11 juegos educativos de lectura, memoria, fonética y vocabulario para niños de 3 a 12 años",
+    "edades": "3-12"
+  },
+  "juegos": {
+    "atrapa_cuento": {
+      "nombre": "Atrapa el Cuento",
+      "icono": "./assets/Fantasia.png",
+      "edades": "3-8",
+      "modos": [
+        "click",
+        "basket"
+      ],
+      "distractores": [
+        "sol",
+        "luna",
+        "estrella",
+        "bosque",
+        "magia",
+        "camino",
+        "viento",
+        "fuego",
+        "agua",
+        "mar",
+        "roca",
+        "cristal",
+        "viaje",
+        "cielo",
+        "sombra",
+        "luz",
+        "tesoro",
+        "misterio",
+        "llave",
+        "puerta",
+        "brillo",
+        "tiempo",
+        "sueño",
+        "fuerza",
+        "vuelo",
+        "río",
+        "reino",
+        "portal",
+        "trueno",
+        "brisa",
+        "sol",
+        "luna",
+        "estrella",
+        "bosque",
+        "magia",
+        "camino",
+        "viento",
+        "fuego",
+        "agua",
+        "mar",
+        "roca",
+        "cristal",
+        "viaje",
+        "cielo",
+        "sombra",
+        "luz",
+        "tesoro",
+        "misterio",
+        "llave",
+        "puerta",
+        "brillo",
+        "tiempo",
+        "sueño",
+        "fuerza",
+        "vuelo",
+        "río",
+        "reino",
+        "portal",
+        "trueno",
+        "brisa",
+        "montaña",
+        "valle",
+        "desierto",
+        "niebla",
+        "tormenta",
+        "arcoíris",
+        "rocío",
+        "rayo",
+        "relámpago",
+        "aurora",
+        "atardecer",
+        "amanecer",
+        "noche",
+        "día",
+        "mes",
+        "año",
+        "siglo",
+        "eternidad",
+        "espacio",
+        "galaxia",
+        "planeta",
+        "cometa",
+        "meteorito",
+        "polvo",
+        "arena",
+        "limo",
+        "barro",
+        "tierra",
+        "jardín",
+        "flor",
+        "árbol",
+        "raíz",
+        "semilla",
+        "hoja",
+        "fruto",
+        "rama",
+        "tronco",
+        "raíces",
+        "hojas",
+        "pétalo",
+        "espinas",
+        "frágil",
+        "fuerte",
+        "ligero",
+        "pesado",
+        "calma",
+        "furia",
+        "ira",
+        "amor",
+        "odio",
+        "alegría",
+        "tristeza",
+        "esperanza",
+        "temor",
+        "valor",
+        "honor",
+        "traición",
+        "lealtad",
+        "amistad",
+        "enemigo",
+        "aliado",
+        "guerrero",
+        "héroe",
+        "villano",
+        "rey",
+        "príncipe",
+        "duque",
+        "caballero",
+        "palacio",
+        "castillo",
+        "fortaleza",
+        "muralla",
+        "puente",
+        "camino",
+        "sendero",
+        "carretera",
+        "sendero",
+        "calle",
+        "plaza",
+        "mercado",
+        "tienda",
+        "bodega",
+        "almacén",
+        "depósito",
+        "cueva",
+        "túnel",
+        "abismo",
+        "precipicio",
+        "volcán",
+        "cráter",
+        "lava",
+        "ceniza",
+        "carbón",
+        "diamante",
+        "oro",
+        "plata",
+        "cobre",
+        "hierro",
+        "bronce",
+        "acero",
+        "metal",
+        "plomo",
+        "estaño",
+        "mercurio",
+        "azufre",
+        "sal",
+        "azúcar",
+        "miel",
+        "vino",
+        "cerveza",
+        "leche",
+        "pan",
+        "queso",
+        "carne",
+        "pez",
+        "aves",
+        "bestia",
+        "criatura",
+        "monstruo",
+        "dragón",
+        "fantasma",
+        "espíritu",
+        "alma",
+        "mente",
+        "corazón",
+        "espada",
+        "escudo",
+        "lanza",
+        "arco",
+        "flecha",
+        "daga",
+        "mazas",
+        "martillo",
+        "hacha",
+        "espadas",
+        "armadura",
+        "yelmo",
+        "botas",
+        "capa",
+        "túnica",
+        "vestido",
+        "ropa",
+        "zapato",
+        "gorro",
+        "sombrero",
+        "anillo",
+        "collar",
+        "pulsera",
+        "diadema",
+        "corona",
+        "cetro",
+        "bastón",
+        "varita",
+        "libro",
+        "pergamino",
+        "rollo",
+        "mapa",
+        "brújula",
+        "linterna",
+        "antorcha",
+        "vela",
+        "lámpara",
+        "hogar",
+        "chimenea",
+        "fogata",
+        "brasas",
+        "ceniza",
+        "humo",
+        "vapor",
+        "nieve",
+        "hielo",
+        "granizo",
+        "lluvia",
+        "tempestad",
+        "huracán",
+        "vendaval",
+        "tifón",
+        "terremoto",
+        "tsunami",
+        "inundación",
+        "sequía",
+        "hambruna",
+        "guerra",
+        "batalla",
+        "conflicto",
+        "lucha",
+        "pelea",
+        "combate",
+        "duelo",
+        "torneo",
+        "campeonato",
+        "trofeo",
+        "premio",
+        "medalla",
+        "bandera",
+        "estandarte",
+        "pendón",
+        "heraldo",
+        "trompeta",
+        "tambor",
+        "violín",
+        "arpa",
+        "guitarra",
+        "flauta",
+        "canto",
+        "poema",
+        "versos",
+        "soneto",
+        "épico",
+        "leyenda",
+        "historia",
+        "fábula",
+        "cuento",
+        "novela",
+        "capítulo",
+        "página",
+        "letra",
+        "texto",
+        "palabra",
+        "frase",
+        "oración",
+        "discurso",
+        "sermón",
+        "consejo",
+        "advertencia",
+        "amenaza",
+        "promesa",
+        "juramento",
+        "voto",
+        "pacto",
+        "contrato",
+        "tratado",
+        "alianza",
+        "paz",
+        "tregua",
+        "rendición",
+        "victoria",
+        "derrota",
+        "triunfo",
+        "fracaso",
+        "éxito",
+        "suerte",
+        "destino",
+        "azar",
+        "casualidad",
+        "milagro",
+        "prodigio",
+        "maravilla",
+        "señal",
+        "presagio",
+        "profecía",
+        "visión",
+        "sueño",
+        "alucina",
+        "ilusión",
+        "engaño",
+        "mentira",
+        "verdad",
+        "certeza",
+        "duda",
+        "pregunta",
+        "respuesta",
+        "enigma",
+        "acertijo",
+        "problema",
+        "solución",
+        "descubrimiento",
+        "invención",
+        "creación",
+        "arte",
+        "artista",
+        "obras",
+        "pintura",
+        "escultura",
+        "dibujo",
+        "color",
+        "forma",
+        "línea",
+        "punto",
+        "figura",
+        "silueta",
+        "reflejo",
+        "imagen",
+        "espejo",
+        "vidrio",
+        "ventana",
+        "cortina",
+        "telón",
+        "escenario",
+        "teatro",
+        "actor",
+        "obra",
+        "representación",
+        "función",
+        "audiencia",
+        "público",
+        "multitud",
+        "gente",
+        "pueblo",
+        "masa",
+        "crowd",
+        "grupo",
+        "tribu",
+        "familia",
+        "clan",
+        "linaje",
+        "generación",
+        "ancestro",
+        "descendiente",
+        "padres",
+        "madre",
+        "hijo",
+        "niño",
+        "niña",
+        "bebé",
+        "infancia",
+        "juventud",
+        "adultez",
+        "vejez",
+        "muerte",
+        "nacimiento",
+        "vida",
+        "existencia",
+        "ser",
+        "alma",
+        "conciencia",
+        "pensamiento",
+        "idea",
+        "concepto",
+        "teoría",
+        "práctica",
+        "acción",
+        "movimiento",
+        "reposo",
+        "quietud",
+        "silencio",
+        "ruido",
+        "sonido",
+        "música",
+        "melodía",
+        "ritmo",
+        "canción",
+        "baile",
+        "gesto",
+        "expresión",
+        "rostro",
+        "mirada",
+        "ojo",
+        "nariz",
+        "boca",
+        "labios",
+        "dientes",
+        "lengua",
+        "mano",
+        "dedos",
+        "pie",
+        "cabeza",
+        "cuello",
+        "hombros",
+        "pecho",
+        "espalda",
+        "brazo",
+        "pierna",
+        "rodilla",
+        "cadera",
+        "vientre",
+        "corazón",
+        "riñón",
+        "hígado",
+        "pulmón",
+        "estómago",
+        "sangre",
+        "hueso",
+        "músculo",
+        "nervio",
+        "piel",
+        "cabello",
+        "uñas",
+        "dientes",
+        "sueño",
+        "despertar",
+        "vigilia",
+        "fatiga",
+        "energía",
+        "fuerza",
+        "debilidad",
+        "enfermedad",
+        "cura",
+        "remedio",
+        "medicina",
+        "doctores",
+        "sanador",
+        "bruja",
+        "hechicero",
+        "mago",
+        "sabio",
+        "viejo",
+        "joven",
+        "niño",
+        "adulto",
+        "anciano",
+        "mujer",
+        "hombre",
+        "personas",
+        "humanos",
+        "criaturas",
+        "animales",
+        "plantas",
+        "árboles",
+        "flores",
+        "hierbas",
+        "frutos",
+        "semillas",
+        "raíces",
+        "hojas",
+        "ramas",
+        "troncos",
+        "forestas",
+        "selvas",
+        "desiertos",
+        "montañas",
+        "colinas",
+        "valles",
+        "llanos",
+        "praderas",
+        "pampas",
+        "planicies",
+        "playas",
+        "costas",
+        "ríos",
+        "lagos",
+        "lagunas",
+        "estanques",
+        "charcos",
+        "manantiales",
+        "fuentes",
+        "nacientes",
+        "cataratas",
+        "saltos",
+        "cascadas",
+        "océanos",
+        "mares",
+        "bahías",
+        "puertos",
+        "playas",
+        "islas",
+        "archipiélagos",
+        "continentes",
+        "territorios",
+        "países",
+        "naciones",
+        "imperios",
+        "reinos",
+        "dominios",
+        "posesiones",
+        "propiedades",
+        "bienes",
+        "riquezas",
+        "tesoros",
+        "joyas",
+        "pedrería",
+        "gemas",
+        "piedras",
+        "metales",
+        "monedas",
+        "dinero",
+        "oro",
+        "plata",
+        "cobre",
+        "bronce",
+        "fierro",
+        "acero",
+        "hierro",
+        "latón",
+        "mercurio",
+        "platino",
+        "diamante",
+        "rubí",
+        "zafiro",
+        "esmeralda",
+        "ópalo",
+        "ámbar",
+        "perla",
+        "coral",
+        "concha",
+        "caracol",
+        "bivalvo",
+        "molusco",
+        "gusano",
+        "insecto",
+        "arácnido",
+        "crustáceo",
+        "mamífero",
+        "ave",
+        "reptil",
+        "anfibio",
+        "peces",
+        "ballena",
+        "delfín",
+        "tiburón",
+        "tortuga",
+        "cocodrilo",
+        "serpiente",
+        "lagarto",
+        "camaleón",
+        "rana",
+        "sapo",
+        "tritón",
+        "salamandra",
+        "murciélago",
+        "lechuza",
+        "búho",
+        "halcón",
+        "aguila",
+        "águila",
+        "cuervo",
+        "grulla",
+        "cisne",
+        "pavo real",
+        "colibrí",
+        "gaviota",
+        "pingüino",
+        "pingüinos",
+        "loro",
+        "papagayo",
+        "canario",
+        "jilguero",
+        "gorrión",
+        "ruiseñor",
+        "paloma",
+        "tórtola",
+        "buho",
+        "león",
+        "tigre",
+        "jaguar",
+        "pantera",
+        "lynx",
+        "gato",
+        "perro",
+        "lobo",
+        "zorro",
+        "oso",
+        "panda",
+        "koala",
+        "elefante",
+        "rinoceronte",
+        "hipopótamo",
+        "girafa",
+        "cebra",
+        "caballo",
+        "burro",
+        "mula",
+        "buey",
+        "vaca",
+        "toro",
+        "ternero",
+        "oveja",
+        "cordero",
+        "carnero",
+        "cabrito",
+        "cabra",
+        "goat",
+        "cerdo",
+        "lechón",
+        "jabalí",
+        "jabalís",
+        "conejo",
+        "liebre",
+        "ardilla",
+        "marmota",
+        "nutria",
+        "castor",
+        "lince",
+        "puma",
+        "jaguar",
+        "leopardo",
+        "guepardo",
+        "tigre",
+        "león",
+        "hyena",
+        "hiena",
+        "chacal",
+        "lobos",
+        "zorros",
+        "osos",
+        "osos polar",
+        "osos grizzly",
+        "osos pardos",
+        "osos negros",
+        "osos panda",
+        "osos koala"
+      ],
+      "temas": {
+        "fantasia": [
+          {
+            "n": 3,
+            "frase": "Dragones vuelan alto."
+          },
+          {
+            "n": 4,
+            "frase": "El mago lanzó fuego."
+          },
+          {
+            "n": 5,
+            "frase": "Un duende encontró oro puro."
+          },
+          {
+            "n": 6,
+            "frase": "La hada mágica ilumina el bosque."
+          },
+          {
+            "n": 7,
+            "frase": "El gran dragón verde custodia el tesoro."
+          },
+          {
+            "n": 8,
+            "frase": "Un antiguo libro de hechizos abrió sus páginas."
+          },
+          {
+            "n": 10,
+            "frase": "La joven princesa cruzó el puente de cristal del reino."
+          },
+          {
+            "n": 12,
+            "frase": "Los duendes cantarines bailaban felices bajo las brillantes estrellas de la noche."
+          },
+          {
+            "n": 14,
+            "frase": "Un unicornio alado descendió amablemente para saludar a todos los niños del pueblo encantado."
+          },
+          {
+            "n": 15,
+            "frase": "El sabio hechicero transformó las piedras ordinarias en brillantes diamantes multicolores con su varita."
+          }
+        ],
+        "espacio": [
+          {
+            "n": 3,
+            "frase": "Cohetes al espacio."
+          },
+          {
+            "n": 4,
+            "frase": "Las estrellas relucen brillante."
+          },
+          {
+            "n": 5,
+            "frase": "Un astronauta explora la luna."
+          },
+          {
+            "n": 6,
+            "frase": "El satélite orbita la tierra azul."
+          },
+          {
+            "n": 7,
+            "frase": "La nave viaja por la vía láctea."
+          },
+          {
+            "n": 8,
+            "frase": "Un cometa radiante cruzó el cielo nocturno."
+          },
+          {
+            "n": 9,
+            "frase": "Los robots espaciales recolectan cristales luminosos en Marte."
+          },
+          {
+            "n": 12,
+            "frase": "Elena piloteó su nave veloz a través de los anillos centelleantes de Saturno."
+          },
+          {
+            "n": 14,
+            "frase": "La estación espacial internacional envió un mensaje pacífico a través de las galaxias lejanas."
+          },
+          {
+            "n": 15,
+            "frase": "El telescopio gigante descubrió un hermoso planeta cubierto enteramente por océanos de color violeta."
+          }
+        ],
+        "bosque": [
+          {
+            "n": 3,
+            "frase": "Árboles muy altos."
+          },
+          {
+            "n": 4,
+            "frase": "El río fluye limpio."
+          },
+          {
+            "n": 5,
+            "frase": "Una mariposa vuela entre flores."
+          },
+          {
+            "n": 6,
+            "frase": "Los pájaros cantan al amanecer brillante."
+          },
+          {
+            "n": 7,
+            "frase": "El venado camina suave por el musgo."
+          },
+          {
+            "n": 8,
+            "frase": "Una ardilla rápida esconde bellotas bajo la tierra."
+          },
+          {
+            "n": 10,
+            "frase": "El viejo roble sagrado protege a todos los pequeños animales."
+          },
+          {
+            "n": 12,
+            "frase": "La niebla matutina cubría el sendero secreto que llevaba al manantial misterioso."
+          },
+          {
+            "n": 14,
+            "frase": "Flores multicolores se abrían suavemente al recibir la tibia luz del sol poniente."
+          },
+          {
+            "n": 15,
+            "frase": "Un pequeño zorro curioso exploró la profunda cueva oculta detrás de la gran cascada."
+          }
+        ],
+        "oceano": [
+          {
+            "n": 3,
+            "frase": "Peces en el mar."
+          },
+          {
+            "n": 4,
+            "frase": "El delfín salta alto."
+          },
+          {
+            "n": 5,
+            "frase": "Las olas chocan en rocas."
+          },
+          {
+            "n": 6,
+            "frase": "Un pulpo gigante explora el coral."
+          },
+          {
+            "n": 7,
+            "frase": "La ballena canta en el azul profundo."
+          },
+          {
+            "n": 8,
+            "frase": "El submarino amarillo explora la fosa marina oscura."
+          },
+          {
+            "n": 10,
+            "frase": "Las tortugas marinas nadan pacíficamente hacia la playa dorada."
+          },
+          {
+            "n": 12,
+            "frase": "Caballitos de mar multicolores se refugiaron dentro de la gran barrera de coral."
+          },
+          {
+            "n": 14,
+            "frase": "El anciano marinero observó la majestuosa silueta de un barco fantasma en la bruma."
+          },
+          {
+            "n": 15,
+            "frase": "Brillantes medusas luminosas iluminaban la profundidad del océano como pequeñas estrellas submarinas de colores."
+          }
+        ],
+        "robots": [
+          {
+            "n": 3,
+            "frase": "Robots muy inteligentes."
+          },
+          {
+            "n": 4,
+            "frase": "El androide saluda amable."
+          },
+          {
+            "n": 5,
+            "frase": "Circuitos de energía dorada procesan."
+          },
+          {
+            "n": 6,
+            "frase": "La máquina construyó una casa moderna."
+          },
+          {
+            "n": 7,
+            "frase": "El pequeño robot limpia el parque verde."
+          },
+          {
+            "n": 8,
+            "frase": "Una inteligencia artificial aprendió a pintar hermosos cuadros."
+          },
+          {
+            "n": 10,
+            "frase": "Coches voladores sin conductor recorren las autopistas de luz solar."
+          },
+          {
+            "n": 12,
+            "frase": "El autómata explorador reparó el panel solar dañado durante la gran tormenta."
+          },
+          {
+            "n": 14,
+            "frase": "Nuevas invenciones tecnológicas mejoraron la calidad de vida de todos los ciudadanos del planeta."
+          },
+          {
+            "n": 15,
+            "frase": "El simpático robot guardián cuidó las flores del jardín botánico futurista con delicadeza infinita."
+          }
+        ],
+        "piratas": [
+          {
+            "n": 3,
+            "frase": "Barcos en el mar."
+          },
+          {
+            "n": 4,
+            "frase": "El capitán busca oro."
+          },
+          {
+            "n": 5,
+            "frase": "El mapa marca la isla."
+          },
+          {
+            "n": 6,
+            "frase": "Izaron las velas negras con fuerza."
+          },
+          {
+            "n": 7,
+            "frase": "El loro verde grita en el mástil."
+          },
+          {
+            "n": 8,
+            "frase": "Desenterraron un cofre lleno de monedas doradas."
+          },
+          {
+            "n": 10,
+            "frase": "La tripulación valiente navega guiada por la brújula de plata."
+          },
+          {
+            "n": 12,
+            "frase": "El intrépido pirata encontró la cueva secreta indicada en el plano antiguo."
+          },
+          {
+            "n": 14,
+            "frase": "Las olas gigantes tambalearon el barco corsario durante la feroz tormenta tropical nocturna."
+          },
+          {
+            "n": 15,
+            "frase": "El anciano corsario compartió fascinantes historias de batallas legendarias bajo el cielo estrellado del Caribe."
+          }
+        ],
+        "animales": [
+          {
+            "n": 3,
+            "frase": "Gatos juegan felices."
+          },
+          {
+            "n": 4,
+            "frase": "El perro corre rápido."
+          },
+          {
+            "n": 5,
+            "frase": "Un panda come bambú verde."
+          },
+          {
+            "n": 6,
+            "frase": "El león ruge en la sabana."
+          },
+          {
+            "n": 7,
+            "frase": "Los monos saltan de rama en rama."
+          },
+          {
+            "n": 8,
+            "frase": "Un pingüino elegante se desliza en la nieve."
+          },
+          {
+            "n": 10,
+            "frase": "La jirafa alta alcanza las hojas frescas del árbol gigante."
+          },
+          {
+            "n": 12,
+            "frase": "Los osos polares nadan alegremente en las heladas y cristalinas aguas del ártico."
+          },
+          {
+            "n": 14,
+            "frase": "Un castor trabajador construyó una fuerte presa de madera en medio del río calmo."
+          },
+          {
+            "n": 15,
+            "frase": "El colorido guacamayo voló libremente sobre las copas selváticas saludando a la alegre fauna."
+          }
+        ],
+        "castillo": [
+          {
+            "n": 3,
+            "frase": "Torres muy altas."
+          },
+          {
+            "n": 4,
+            "frase": "El rey viste corona."
+          },
+          {
+            "n": 5,
+            "frase": "El caballero protege el reino."
+          },
+          {
+            "n": 6,
+            "frase": "El foso de agua es profundo."
+          },
+          {
+            "n": 7,
+            "frase": "Las trompetas suenan en el gran salón."
+          },
+          {
+            "n": 8,
+            "frase": "La reina camina por los hermosos jardines reales."
+          },
+          {
+            "n": 10,
+            "frase": "Estandartes de colores flamean en lo alto de las murallas."
+          },
+          {
+            "n": 12,
+            "frase": "El joven leal guardián custodió la puerta principal durante la fría noche invernal."
+          },
+          {
+            "n": 14,
+            "frase": "Elegantes carruajes de madera pulida llegaron al gran baile organizado por el monarca."
+          },
+          {
+            "n": 15,
+            "frase": "El antiguo mapa del castillo revelaba pasadizos secretos escondidos detrás de las colosales tapicerías."
+          }
+        ],
+        "tiempo": [
+          {
+            "n": 3,
+            "frase": "El tiempo vuela."
+          },
+          {
+            "n": 4,
+            "frase": "El reloj marca doce."
+          },
+          {
+            "n": 5,
+            "frase": "Un portal del tiempo abrió."
+          },
+          {
+            "n": 6,
+            "frase": "Viajaron al pasado distante y misterioso."
+          },
+          {
+            "n": 7,
+            "frase": "Dinosaurios gigantes caminaban por la tierra."
+          },
+          {
+            "n": 8,
+            "frase": "El relojero ajustó las clavijas de bronce brillante."
+          },
+          {
+            "n": 10,
+            "frase": "La máquina del tiempo encendió sus luces doradas con energía."
+          },
+          {
+            "n": 12,
+            "frase": "Exploradores temporales visitaron la grandiosa época de las pirámides del antiguo Egipto."
+          },
+          {
+            "n": 14,
+            "frase": "Un engranaje mágico permitía pausar los segundos para contemplar los hermosos atardeceres dorados."
+          },
+          {
+            "n": 15,
+            "frase": "Los crononautas guardaron valiosos registros históricos antes de regresar al presente sin alterar nada."
+          }
+        ],
+        "ciudad": [
+          {
+            "n": 3,
+            "frase": "Luces de ciudad."
+          },
+          {
+            "n": 4,
+            "frase": "Los coches transitan rápido."
+          },
+          {
+            "n": 5,
+            "frase": "Edificios altos tocan el cielo."
+          },
+          {
+            "n": 6,
+            "frase": "La gente camina por las aceras."
+          },
+          {
+            "n": 7,
+            "frase": "El tranvía eléctrico cruza la avenida principal."
+          },
+          {
+            "n": 8,
+            "frase": "Músicos callejeros alegran las tardes en la plaza."
+          },
+          {
+            "n": 10,
+            "frase": "El gran parque central ofrece sombra verde a los visitantes."
+          },
+          {
+            "n": 12,
+            "frase": "Los rascacielos iluminados encendieron miles de ventanas al caer la noche sobre la metrópoli."
+          },
+          {
+            "n": 14,
+            "frase": "Alegres niños volaban cometas multicolores en el anfiteatro abierto del parque de la ciudad."
+          },
+          {
+            "n": 15,
+            "frase": "El puente colgante de la bahía unía las dos bulliciosas orillas con sus cables dorados."
+          }
+        ]
+      }
+    },
+    "consecuencias": {
+      "nombre": "Consecuencias de Libros",
+      "icono": "assets/Libros.png",
+      "edades": "5-12",
+      "libros": {
+        "principito": {
+          "titulo": "El Principito",
+          "autor": "Antoine de Saint-Exupéry",
+          "fragmentos": [
+            "Sólo con el corazón",
+            "se puede ver bien;",
+            "lo esencial",
+            "es invisible",
+            "para los ojos.",
+            "Fue el tiempo",
+            "que pasaste",
+            "con tu rosa",
+            "lo que la hizo",
+            "tan importante.",
+            "Eres responsable",
+            "para siempre",
+            "de lo que",
+            "has domesticado.",
+            "Caminando recto",
+            "no se llega lejos."
+          ]
+        },
+        "alicia": {
+          "titulo": "Alicia en el País de las Maravillas",
+          "autor": "Lewis Carroll",
+          "fragmentos": [
+            "Alicia vio caer",
+            "un conejo blanco",
+            "con chaleco",
+            "y un reloj.",
+            "Corrió tras él",
+            "y cayó por",
+            "una profunda madriguera",
+            "llena de estantes.",
+            "Llegó a un salón",
+            "con muchas puertas",
+            "y una llave de oro",
+            "sobre la mesa.",
+            "Bebió un frasco",
+            "que decía BÉBEME",
+            "y se volvió pequeña",
+            "para entrar al jardín."
+          ]
+        },
+        "oz": {
+          "titulo": "El Mago de Oz",
+          "autor": "L. Frank Baum",
+          "fragmentos": [
+            "Un gran ciclón",
+            "levantó la casa",
+            "de la pequeña Dorothy",
+            "y su perro Toto.",
+            "Aterrizaron suavemente",
+            "en la tierra",
+            "de los Munchkins.",
+            "Siguió el camino",
+            "de baldosas amarillas",
+            "hacia Ciudad Esmeralda.",
+            "Encontró al Espantapájaros,",
+            "al Hombre de Hojalata",
+            "y al León Cobarde.",
+            "Juntos buscaron",
+            "al Gran Mago",
+            "para cumplir sus deseos."
+          ]
+        },
+        "quijote": {
+          "titulo": "Don Quijote de la Mancha",
+          "autor": "Miguel de Cervantes",
+          "fragmentos": [
+            "En un lugar",
+            "de la Mancha,",
+            "de cuyo nombre",
+            "no quiero acordarme,",
+            "vivía un hidalgo.",
+            "Leía tantos libros",
+            "de caballería",
+            "que decidió ser",
+            "caballero andante.",
+            "Ensilló a Rocinante",
+            "y nombró escudero",
+            "al fiel Sancho Panza.",
+            "Vio unos gigantes",
+            "que eran molinos",
+            "y se lanzó al campo",
+            "en busca de aventuras."
+          ]
+        }
+      }
+    },
+    "lectometro": {
+      "nombre": "Lectómetro",
+      "icono": "./assets/zorro.png",
+      "edades": "7-12",
+      "velocidades": [
+        200,
+        300,
+        400
+      ],
+      "textos": {
+        "faro": {
+          "titulo": "El Misterio del Faro Solitario",
+          "texto": "En una pequeña isla rocosa se alzaba un faro antiguo que iluminaba el océano todas las noches sin falta. La gente del pueblo costero decía que el guardián nunca dormía porque cuidaba un secreto enterrado bajo las piedras principales.",
+          "preguntas": [
+            {
+              "p": "¿Dónde se alzaba el faro antiguo?",
+              "opciones": [
+                "En una isla rocosa",
+                "En una gran ciudad",
+                "En una montaña"
+              ],
+              "correcta": 0
+            },
+            {
+              "p": "¿Cuándo iluminaba el océano el faro?",
+              "opciones": [
+                "Solo en tormentas",
+                "Todas las noches",
+                "Cada semana"
+              ],
+              "correcta": 1
+            },
+            {
+              "p": "¿Qué cuidaba el guardián bajo las piedras?",
+              "opciones": [
+                "Un tesoro pirata",
+                "Un secreto enterrado",
+                "Un libro mágico"
+              ],
+              "correcta": 1
+            }
+          ]
+        },
+        "galaxia": {
+          "titulo": "Viaje al Centro de la Galaxia",
+          "texto": "La nave estelar exploradora cruzó el cinturón de asteroides a una velocidad deslumbrante. Los astronautas observaban constelaciones brillantes y planetas de colores nunca antes registrados en los mapas de la tierra.",
+          "preguntas": [
+            {
+              "p": "¿Qué cruzó la nave estelar?",
+              "opciones": [
+                "Un agujero negro",
+                "El cinturón de asteroides",
+                "Los anillos de Saturno"
+              ],
+              "correcta": 1
+            },
+            {
+              "p": "¿Cómo eran los planetas?",
+              "opciones": [
+                "De colores no registrados",
+                "Sin interés",
+                "A través de un espejo"
+              ],
+              "correcta": 0
+            },
+            {
+              "p": "¿A qué velocidad viajaba la nave?",
+              "opciones": [
+                "Muy lenta",
+                "Lenta",
+                "Deslumbrante"
+              ],
+              "correcta": 2
+            }
+          ]
+        },
+        "tiempo": {
+          "titulo": "La Brecha del Tiempo",
+          "texto": "Un viejo relojero descubrió un engranaje dorado que detenía los segundos por unos instantes. Al girarlo hacia atrás, las sombras de la habitación caminaban en reversa revelando mensajes secretos del pasado.",
+          "preguntas": [
+            {
+              "p": "¿Quién descubrió el engranaje dorado?",
+              "opciones": [
+                "Un joven explorador",
+                "Un viejo relojero",
+                "Un sabio rey"
+              ],
+              "correcta": 1
+            },
+            {
+              "p": "¿Qué sucedía al girarlo hacia atrás?",
+              "opciones": [
+                "Las sombras caminaban en reversa",
+                "El reloj explotaba",
+                "Aparecía un portal"
+              ],
+              "correcta": 0
+            },
+            {
+              "p": "¿Qué revelaban las sombras?",
+              "opciones": [
+                "Mapa del tesoro",
+                "Mensajes secretos del pasado",
+                "Una receta"
+              ],
+              "correcta": 1
+            }
+          ]
+        }
+      }
+    },
+    "conectar_palabras": {
+      "nombre": "Conectar Palabras",
+      "icono": "assets/icon-connect.svg",
+      "edades": "4-11",
+      "conjuntos": [
+        {
+          "tipo": "Sinónimos",
+          "pares": [
+            [
+              "Rápido",
+              "Veloz"
+            ],
+            [
+              "Grande",
+              "Enorme"
+            ],
+            [
+              "Feliz",
+              "Contento"
+            ],
+            [
+              "Pequeño",
+              "Diminuto"
+            ]
+          ]
+        },
+        {
+          "tipo": "Opuestos",
+          "pares": [
+            [
+              "Día",
+              "Noche"
+            ],
+            [
+              "Alto",
+              "Bajo"
+            ],
+            [
+              "Caliente",
+              "Frío"
+            ],
+            [
+              "Claro",
+              "Oscuro"
+            ]
+          ]
+        },
+        {
+          "tipo": "Animales",
+          "pares": [
+            [
+              "Gato",
+              "Ratón"
+            ],
+            [
+              "Perro",
+              "Hueso"
+            ],
+            [
+              "Pájaro",
+              "Nido"
+            ],
+            [
+              "Pez",
+              "Ola"
+            ]
+          ]
+        },
+        {
+          "tipo": "Escuela",
+          "pares": [
+            [
+              "Libro",
+              "Cuaderno"
+            ],
+            [
+              "Maestro",
+              "Pupitre"
+            ],
+            [
+              "Lápiz",
+              "Tiza"
+            ],
+            [
+              "Recreo",
+              "Patio"
+            ]
+          ]
+        },
+        {
+          "tipo": "Naturaleza",
+          "pares": [
+            [
+              "Árbol",
+              "Bosque"
+            ],
+            [
+              "Río",
+              "Puente"
+            ],
+            [
+              "Flor",
+              "Jardín"
+            ],
+            [
+              "Sol",
+              "Sombra"
+            ]
+          ]
+        },
+        {
+          "tipo": "Objetos",
+          "pares": [
+            [
+              "Llave",
+              "Puerta"
+            ],
+            [
+              "Silla",
+              "Mesa"
+            ],
+            [
+              "Vaso",
+              "Botella"
+            ],
+            [
+              "Cama",
+              "Almohada"
+            ]
+          ]
+        },
+        {
+          "tipo": "Transportes",
+          "pares": [
+            [
+              "Coche",
+              "Carretera"
+            ],
+            [
+              "Barco",
+              "Muelle"
+            ],
+            [
+              "Avión",
+              "Aeropuerto"
+            ],
+            [
+              "Bici",
+              "Casco"
+            ]
+          ]
+        },
+        {
+          "tipo": "Cuentos",
+          "pares": [
+            [
+              "Hada",
+              "Hechizo"
+            ],
+            [
+              "Dragón",
+              "Castillo"
+            ],
+            [
+              "Pirata",
+              "Tesoro"
+            ],
+            [
+              "Princesa",
+              "Corona"
+            ]
+          ]
+        }
+      ]
+    },
+    "clasificar_vocales": {
+      "nombre": "Clasificar Vocales",
+      "icono": "assets/icon-vocales.svg",
+      "edades": "3-8",
+      "vocales": [
+        "A",
+        "E",
+        "I",
+        "O",
+        "U"
+      ],
+      "consonantes": "BCDFGHJKLMNPRSTV"
+    },
+    "sopa_letras": {
+      "nombre": "Sopa de Letras",
+      "icono": "assets/icon-sopa.svg",
+      "edades": "5-12",
+      "tamanio": 10,
+      "conjuntos": [
+        [
+          "GATO",
+          "PERRO",
+          "SOL",
+          "LUNA",
+          "MAR"
+        ],
+        [
+          "AVE",
+          "PEZ",
+          "OSO",
+          "LOBO",
+          "RANA"
+        ],
+        [
+          "FLOR",
+          "HOJA",
+          "ARBOL",
+          "RIO",
+          "NUBE"
+        ],
+        [
+          "CASA",
+          "COCHE",
+          "LIBRO",
+          "JUEGO",
+          "TREN"
+        ],
+        [
+          "PAN",
+          "QUESO",
+          "MIEL",
+          "MANZANA",
+          "UVA"
+        ],
+        [
+          "BOLA",
+          "JUEGO",
+          "CARRERA",
+          "EQUIPO",
+          "GOL"
+        ]
+      ]
+    },
+    "conciencia_fonologica": {
+      "nombre": "Conciencia Fonológica",
+      "icono": "assets/icon-fonologia.svg",
+      "edades": "4-10",
+      "palabras": [
+        {
+          "palabra": "CASA",
+          "inicial": "C"
+        },
+        {
+          "palabra": "JARDÍN",
+          "inicial": "J"
+        },
+        {
+          "palabra": "LUNA",
+          "inicial": "L"
+        },
+        {
+          "palabra": "FUEGO",
+          "inicial": "F"
+        },
+        {
+          "palabra": "DEDO",
+          "inicial": "D"
+        },
+        {
+          "palabra": "MARIPOSA",
+          "inicial": "M"
+        },
+        {
+          "palabra": "NUBE",
+          "inicial": "N"
+        },
+        {
+          "palabra": "SAPO",
+          "inicial": "S"
+        },
+        {
+          "palabra": "PERRO",
+          "inicial": "P"
+        },
+        {
+          "palabra": "RANA",
+          "inicial": "R"
+        },
+        {
+          "palabra": "TIGRE",
+          "inicial": "T"
+        },
+        {
+          "palabra": "VACA",
+          "inicial": "V"
+        },
+        {
+          "palabra": "BOLA",
+          "inicial": "B"
+        },
+        {
+          "palabra": "GATO",
+          "inicial": "G"
+        },
+        {
+          "palabra": "KIWI",
+          "inicial": "K"
+        },
+        {
+          "palabra": "QUESO",
+          "inicial": "Q"
+        },
+        {
+          "palabra": "HILO",
+          "inicial": "H"
+        },
+        {
+          "palabra": "ZORRO",
+          "inicial": "Z"
+        },
+        {
+          "palabra": "YEMA",
+          "inicial": "Y"
+        },
+        {
+          "palabra": "LOCO",
+          "inicial": "L"
+        }
+      ]
+    },
+    "ordena_alfabeto": {
+      "nombre": "Ordena el Alfabeto",
+      "icono": "assets/icon-alfabeto.svg",
+      "edades": "3-7",
+      "alfabeto": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "letras_por_ronda": 6,
+      "rondas": 5
+    },
+    "silabas_encantadas": {
+      "nombre": "Sílabas Encantadas",
+      "icono": "assets/icon-silabas.svg",
+      "edades": "4-9",
+      "palabras": [
+        {
+          "palabra": "GATO",
+          "silabas": [
+            "GA",
+            "TO"
+          ]
+        },
+        {
+          "palabra": "PERRO",
+          "silabas": [
+            "PER",
+            "RO"
+          ]
+        },
+        {
+          "palabra": "LUNA",
+          "silabas": [
+            "LU",
+            "NA"
+          ]
+        },
+        {
+          "palabra": "CASA",
+          "silabas": [
+            "CA",
+            "SA"
+          ]
+        },
+        {
+          "palabra": "MAR",
+          "silabas": [
+            "MAR"
+          ]
+        },
+        {
+          "palabra": "ÁRBOL",
+          "silabas": [
+            "ÁR",
+            "BOL"
+          ]
+        },
+        {
+          "palabra": "FLOR",
+          "silabas": [
+            "FLOR"
+          ]
+        },
+        {
+          "palabra": "SOL",
+          "silabas": [
+            "SOL"
+          ]
+        },
+        {
+          "palabra": "ESTRELLA",
+          "silabas": [
+            "ES",
+            "TRE",
+            "LLA"
+          ]
+        },
+        {
+          "palabra": "FUEGO",
+          "silabas": [
+            "FUE",
+            "GO"
+          ]
+        },
+        {
+          "palabra": "BOLA",
+          "silabas": [
+            "BO",
+            "LA"
+          ]
+        },
+        {
+          "palabra": "LIBRO",
+          "silabas": [
+            "LI",
+            "BRO"
+          ]
+        },
+        {
+          "palabra": "MANO",
+          "silabas": [
+            "MA",
+            "NO"
+          ]
+        },
+        {
+          "palabra": "PIANO",
+          "silabas": [
+            "PIA",
+            "NO"
+          ]
+        },
+        {
+          "palabra": "DEDO",
+          "silabas": [
+            "DE",
+            "DO"
+          ]
+        }
+      ]
+    },
+    "monstruo_letras": {
+      "nombre": "Monstruo Come Letras",
+      "icono": "assets/icon-monstruo.svg",
+      "edades": "3-8",
+      "palabras": [
+        {
+          "palabra": "CASA",
+          "inicial": "C"
+        },
+        {
+          "palabra": "PERRO",
+          "inicial": "P"
+        },
+        {
+          "palabra": "LIBRO",
+          "inicial": "L"
+        },
+        {
+          "palabra": "MESA",
+          "inicial": "M"
+        },
+        {
+          "palabra": "SOL",
+          "inicial": "S"
+        },
+        {
+          "palabra": "NIÑO",
+          "inicial": "N"
+        },
+        {
+          "palabra": "FLOR",
+          "inicial": "F"
+        },
+        {
+          "palabra": "DEDO",
+          "inicial": "D"
+        },
+        {
+          "palabra": "GATO",
+          "inicial": "G"
+        },
+        {
+          "palabra": "VASO",
+          "inicial": "V"
+        },
+        {
+          "palabra": "TREN",
+          "inicial": "T"
+        },
+        {
+          "palabra": "RANA",
+          "inicial": "R"
+        },
+        {
+          "palabra": "BOLA",
+          "inicial": "B"
+        },
+        {
+          "palabra": "JUEGO",
+          "inicial": "J"
+        },
+        {
+          "palabra": "QUESO",
+          "inicial": "Q"
+        },
+        {
+          "palabra": "HILO",
+          "inicial": "H"
+        }
+      ]
+    },
+    "tesoro_palabras": {
+      "nombre": "Tesoro de Palabras",
+      "icono": "assets/icon-tesoro.svg",
+      "edades": "4-10",
+      "cofres": 4,
+      "palabras": [
+        {
+          "palabra": "LEON",
+          "pista": "Es un animal feroz que vive en la sabana"
+        },
+        {
+          "palabra": "PERRO",
+          "pista": "Es tu mejor amigo y ladra"
+        },
+        {
+          "palabra": "GATO",
+          "pista": "Dice miau y le gusta dormir al sol"
+        },
+        {
+          "palabra": "NUBE",
+          "pista": "Está en el cielo y trae lluvia"
+        },
+        {
+          "palabra": "FLOR",
+          "pista": "Crece en el jardín y huele bien"
+        },
+        {
+          "palabra": "SOL",
+          "pista": "Nos da luz y calor durante el día"
+        },
+        {
+          "palabra": "LUNA",
+          "pista": "Sale por la noche y cambia de forma"
+        },
+        {
+          "palabra": "MAR",
+          "pista": "Tiene olas grandes y peces de colores"
+        },
+        {
+          "palabra": "CASA",
+          "pista": "Lugar donde vivimos con la familia"
+        },
+        {
+          "palabra": "ARBOL",
+          "pista": "Tiene tronco, ramas y hojas verdes"
+        },
+        {
+          "palabra": "QUESO",
+          "pista": "Es un alimento hecho de leche"
+        },
+        {
+          "palabra": "TREN",
+          "pista": "Transporta personas por vías de hierro"
+        }
+      ]
+    },
+    "narrador": {
+      "cuentos": [
+        {
+          "titulo": "La semillita valiente",
+          "texto": "Había una vez una semillita que tenía miedo de crecer. Pero un día cayó buena lluvia, sintió el calor del sol y decidió salir. Poco a poco, brotó, creció y se convirtió en un hermoso girasol que alegraba a todos."
+        },
+        {
+          "titulo": "El conejito y las zanahorias",
+          "texto": "Un conejito muy curioso encontró un huerto. Aprendió a compartir sus zanahorias con sus amigos. Descubrió que compartir también nos hace felices."
+        },
+        {
+          "titulo": "La luciérnaga perdida",
+          "texto": "Una luciérnaga se perdió en la noche oscura. Sus amiguitas encendieron sus lucecitas para guiarla de regreso. Juntas, iluminaron todo el bosque."
+        },
+        {
+          "titulo": "El ratoncito escritor",
+          "texto": "A un ratoncito le gustaba contar historias. Escribió cuentos para sus amigos ratones. Pronto, todo el pueblo se reunía a escuchar sus maravillosas historias."
+        },
+        {
+          "titulo": "Las estrellas y los deseos",
+          "texto": "Cada noche, las estrellas escuchaban los deseos de los niños. Quien era amable, veía brillar una estrellita especial solo para él."
+        },
+        {
+          "titulo": "El árbol generoso",
+          "texto": "Un árbol regalaba sus manzanas a quien pasaba. Los pájaros hacían sus nidos en sus ramas. El árbol era feliz al dar."
+        },
+        {
+          "titulo": "La rana y el estanque",
+          "texto": "Una ranita aprendió a cantar y alegraba el estanque con su canción. Todos los animalitos aprendieron a cantar con ella."
+        },
+        {
+          "titulo": "Pinocho y la verdad",
+          "texto": "Pinocho aprendió que decir la verdad siempre es mejor. Aunque a veces cuesta, la verdad nos ayuda a ganar la confianza de los demás."
+        },
+        {
+          "titulo": "Caperucita aprende a cuidar",
+          "texto": "Caperucita Roja aprendió a respetar los caminos, a escuchar y a cuidar de los que ama. Aprendió que el cariño también es protección."
+        },
+        {
+          "titulo": "Los tres cerditos unidos",
+          "texto": "Los tres cerditos trabajaron juntos para construir casas seguras. Descubrieron que unidos son más fuertes que solos."
+        },
+        {
+          "titulo": "La ovejita extraviada",
+          "texto": "Una ovejita se alejó del rebaño, pero el pastor la buscó con amor hasta encontrarla. Todos celebraron su regreso."
+        },
+        {
+          "titulo": "Pulgarcito ingenioso",
+          "texto": "Pulgarcito usó su ingenio para ayudar a su familia. Con astucia y cariño, encontró el camino de vuelta a casa."
+        }
+      ],
+      "cantos": [
+        {
+          "titulo": "Arriba, abajo",
+          "letra": "Arriba, abajo, a un lado y al otro.\nGiro, salto, doy un brinquito.\nArriba, abajo, me pongo contento.\n¡A bailar un ratito!"
+        },
+        {
+          "titulo": "Las vocales",
+          "letra": "A, E, I, O, U.\nLas vocales ya las sé yo.\nA, E, I, O, U.\nCon ellas leo y canto yo."
+        },
+        {
+          "titulo": "Mi carita",
+          "letra": "Tengo dos ojitos para ver.\nDos orejitas para oír.\nUna boquita para hablar y reír.\nNariz chiquita para oler y sentir."
+        },
+        {
+          "titulo": "La hormiguita",
+          "letra": "La hormiguita va al trabajo.\nCarga hojitas sin parar.\nPoco a poco y con cariño\nTodo lo logra terminar."
+        },
+        {
+          "titulo": "Sol solecito",
+          "letra": "Sol solecito, caliéntame un poquito.\nPor hoy, por mañana, por toda la semana.\nSol solecito, dame tu calorcito."
+        },
+        {
+          "titulo": "Los animales",
+          "letra": "El perro ladra guau guau.\nEl gato maulla miau miau.\nLa vaca muge muuu.\nEl pato hace cua cua cua."
+        },
+        {
+          "titulo": "Pimpón",
+          "letra": "Pimpón es un muñeco\nMuy guapo y de cartón.\nSe lava la carita\nCon agua y jabón."
+        },
+        {
+          "titulo": "Estrellita",
+          "letra": "Estrellita, ¿dónde estás?\nMe gustaría jugar ya.\nBrillas en la oscuridad\nComo un farol de verdad."
+        },
+        {
+          "titulo": "Debajo un botón",
+          "letra": "Debajo un botón, ton, ton,\nque había un ratón, ton, ton.\nAy qué chiquitín, tin, tin,\nera aquel ratón, ton, ton."
+        },
+        {
+          "titulo": "Arroz con leche",
+          "letra": "Arroz con leche, me quiero casar\nCon una señorita de San Nicolás.\nQue sepa coser, que sepa bordar,\nQue sepa abrir la puerta para ir a pasear."
+        },
+        {
+          "titulo": "Cabeza, hombros, rodillas y pies",
+          "letra": "Cabeza, hombros, rodillas y pies,\nRodillas y pies.\nCabeza, hombros, rodillas y pies,\nOjos, orejas, boca y nariz."
+        },
+        {
+          "titulo": "Aserrín aserrán",
+          "letra": "Aserrín, aserrán,\nLos maderos de San Juan.\nPiden pan, no les dan,\nPiden queso, les dan hueso,\nY se van."
+        }
+      ],
+      "frases": [
+        "El sol brilla en el cielo azul.",
+        "Las mariposas vuelan entre las flores.",
+        "Me gusta leer cuentos por las tardes.",
+        "Compartir hace feliz a los demás.",
+        "Hay que cuidar las plantas y los animales.",
+        "Una sonrisa alegra el corazón.",
+        "Leer nos lleva a lugares maravillosos.",
+        "Los amigos se ayudan siempre.",
+        "El agua es muy importante para vivir.",
+        "Debemos decir la verdad.",
+        "Cantar alegra nuestro día.",
+        "Con esfuerzo todo se logra.",
+        "La lluvia regala vida a la tierra.",
+        "Es bonito dar las gracias.",
+        "Siempre hay tiempo para jugar y aprender.",
+        "Las estrellas cuidan nuestros sueños.",
+        "Respirar profundo nos calma.",
+        "Cada día es una nueva aventura.",
+        "El respeto hace un mundo mejor.",
+        "Juntos somos más fuertes."
+      ]
+    }
+  },
+  "avatars": [
+    {
+      "id": "zorro",
+      "src": "assets/zorro.png",
+      "nombre": "Zorro"
+    },
+    {
+      "id": "buho",
+      "src": "assets/avatar-buho.svg",
+      "nombre": "Búho"
+    },
+    {
+      "id": "cohete",
+      "src": "assets/avatar-cohete.svg",
+      "nombre": "Cohete"
+    },
+    {
+      "id": "unicornio",
+      "src": "assets/avatar-unicornio.svg",
+      "nombre": "Unicornio"
+    },
+    {
+      "id": "robot",
+      "src": "assets/avatar-robot.svg",
+      "nombre": "Robot"
+    },
+    {
+      "id": "gato",
+      "src": "assets/avatar-gato.svg",
+      "nombre": "Gato"
+    }
+  ]
+}
